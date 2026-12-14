@@ -1,70 +1,49 @@
-# Agenda Smart — UX & Recommendation System Case Study
+# Agenda Smart
 
-## Descrizione
-Agenda Smart è un progetto di interaction design e progettazione concettuale di un sistema intelligente di supporto decisionale per la gestione del tempo quotidiano.
+La progettazione di un sistema che aiuta a decidere come usare il proprio tempo, senza sostituirsi alla persona.
 
-Il progetto nasce dall’analisi delle difficoltà che molte persone incontrano nel decidere come utilizzare il proprio tempo in modo equilibrato tra produttività, benessere e riposo.
+## Contesto
 
-L’obiettivo del sistema non è sostituire l’utente nelle decisioni, ma supportarlo attraverso suggerimenti contestuali, realistici e non giudicanti.
+Progetto individuale per Interaction Design e Recommendation System. È un concept: descrive il modello e l'interazione, non un'applicazione funzionante.
 
----
+Il punto di partenza è la difficoltà di scegliere cosa fare in un dato momento, tenendo insieme studio o lavoro, benessere e riposo.
 
-## Obiettivi del progetto
-- Ridurre il carico cognitivo legato alle decisioni quotidiane
-- Favorire equilibrio tra studio/lavoro e benessere personale
-- Supportare l’utente nei momenti di stanchezza o indecisione
-- Progettare un’interazione semplice, empatica e flessibile
+## Cosa è stato fatto
 
----
+- Analisi del problema secondo lo User-Centred Design.
+- Ricerca utente con interviste semi-strutturate e un questionario online.
+- Tre personas, da cui ho derivato requisiti funzionali, di usabilità e di esperienza d'uso.
+- Scenari d'uso e prototipi a bassa fedeltà: schizzi, poi wireframe riprodotti con l'aiuto dell'AI.
+- Un modello di raccomandazione ibrido: knowledge-based come motore principale, con collaborative filtering item-based di supporto basato su valutazioni da 0 a 5.
 
-## Componenti del progetto
-
-### 🎨 Interaction Design & UX Research
-Il progetto include:
-- Analisi dello spazio del problema
-- User research qualitativa e quantitativa
-- Interviste e questionari
-- Personas
-- Definizione dei requisiti
-- Scenari d’uso
-- Prototipazione low-fidelity
-
-Documento completo disponibile nel PDF:
-- `Progetto Interaction Design.pdf`
-
----
-
-### 🧠 Recommendation System Concept
-Agenda Smart integra un sistema di raccomandazione ibrido progettato per suggerire attività coerenti con:
-- obiettivi personali
-- tempo disponibile
-- livello di energia
-- benessere dell’utente
-
-Il modello combina:
-- Recommendation System knowledge-based
-- Collaborative filtering item-based
-- Algoritmi di scoring dinamico
-
-Documento tecnico disponibile nel PDF:
-- `agenda smart.pdf`
-
----
-
-## Tecnologie e concetti affrontati
-- User-Centred Design (UCD)
-- UX/UI Design
-- Personas & User Research
-- Recommendation Systems
-- Collaborative Filtering
-- Knowledge-Based Systems
-- Decision Support Systems
-- Interaction Design
-
----
-
-## Algoritmo di scoring
-Il sistema utilizza una funzione di scoring per classificare le attività:
+Le attività vengono ordinate con un punteggio di importanza:
 
 ```text
 I = (S * w1) + (H * w2) - (T * w3)
+```
+
+- `S`: quanto l'attività è coerente con gli obiettivi dell'utente.
+- `H`: quanto fa bene alla salute.
+- `T`: quanto costa in tempo ed energie.
+- `w1`, `w2`, `w3`: pesi che bilanciano obiettivi, riposo e svago.
+
+`S`, `H` e `T` sono valori tra 0 e 1. I pesi sono pensati per cambiare anche in base al gradimento e alla frequenza con cui un'attività viene svolta.
+
+## Tecnologie e metodi
+
+User-Centred Design, interaction design, personas, wireframe, recommendation system (knowledge-based e collaborative filtering).
+
+## Risultati
+
+Dalla ricerca emergono bisogni ricorrenti: gli strumenti di pianificazione aiutano con gli impegni fissi ma poco con le scelte flessibili, stanchezza e stress rendono più difficile decidere e il riposo è spesso associato a senso di colpa.
+
+## Limiti
+
+- Campione della ricerca limitato e non rappresentativo.
+- Solo prototipi a bassa fedeltà.
+- Nessuna valutazione del prototipo con utenti.
+- Il modello non può tenere conto di scelte che l'utente non dichiara; senza valutazioni sul gradimento rischia l'overfitting.
+
+---
+
+Scheda del progetto: https://niccolorivera.github.io/progetti/agenda-smart
