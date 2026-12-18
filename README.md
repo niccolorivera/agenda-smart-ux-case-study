@@ -4,7 +4,7 @@ La progettazione di un sistema che aiuta a decidere come usare il proprio tempo,
 
 ## Contesto
 
-Progetto individuale per Interaction Design e Recommendation System. È un concept: descrive il modello e l'interazione, non un'applicazione funzionante.
+Progetto individuale per Interaction Design e Recommendation System. È un concept: descrive il modello e l'interazione. Il punteggio di raccomandazione è stato poi realizzato in un prototipo funzionante, [SideQuest](https://github.com/niccolorivera/sidequest-adaptive-wellbeing-app), che è un progetto a parte.
 
 Il punto di partenza è la difficoltà di scegliere cosa fare in un dato momento, tenendo insieme studio o lavoro, benessere e riposo.
 
@@ -40,8 +40,8 @@ Dalla ricerca emergono bisogni ricorrenti: gli strumenti di pianificazione aiuta
 ## Limiti
 
 - Campione della ricerca limitato e non rappresentativo.
-- Solo prototipi a bassa fedeltà.
-- Nessuna valutazione del prototipo con utenti.
+- Il concept è a bassa fedeltà. Nel prototipo di SideQuest il punteggio ha qualche termine in più rispetto alla formula (la percentuale di energia e ciò che si è fatto da poco) e sono ipotesi da verificare; la parte di collaborative filtering non è realizzata.
+- Nessuna valutazione con utenti.
 - Il modello non può tenere conto di scelte che l'utente non dichiara; senza valutazioni sul gradimento rischia l'overfitting.
 
 ---
